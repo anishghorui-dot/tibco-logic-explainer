@@ -89,6 +89,27 @@ Then: Set category to "minor"
 Otherwise: Set category to "adult"
 ```
 
+## Deployment to GitHub Pages
+
+This project is configured for automatic deployment to GitHub Pages using GitHub Actions.
+
+### Steps to Publish:
+
+1.  **Create a new repository** on GitHub.
+2.  **Push your code** to the new repository:
+    ```bash
+    git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+    git branch -M main
+    git push -u origin main
+    ```
+3.  **Enable GitHub Pages**:
+    *   Go to your repository **Settings**.
+    *   Click on **Pages** in the left sidebar.
+    *   Under **Build and deployment**, select **GitHub Actions** as the source.
+4.  **Wait for the Action**:
+    *   Click on the **Actions** tab to see the deployment workflow running.
+    *   Once green, your site will be live at the URL provided in the workflow details!
+
 ## Technology Stack
 
 - **React**: UI framework
